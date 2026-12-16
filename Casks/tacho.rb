@@ -1,6 +1,6 @@
 cask "tacho" do
-  version "0.1.0"
-  sha256 "95369d3005693a502c3a33a4534c75a30314c975398e6b3abd0c94812d2b7918"
+  version "0.1.1"
+  sha256 "79134a349e2feabdd171084bdbfae00199b9b5cc57ecc5aa1574b711c1589377"
 
   url "https://github.com/gogy717/tacho/releases/download/v#{version}/Tacho-#{version}.zip"
   name "Tacho"
